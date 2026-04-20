@@ -52,8 +52,8 @@
 
 ```bash
 # 1. 클론 & 의존성
-git clone https://github.com/komini00/counsel-automation.git
-cd counsel-automation
+git clone https://github.com/komini00/meeting-transcriber.git
+cd meeting-transcriber
 pip install -r requirements.txt
 
 # 2. 환경변수 설정
