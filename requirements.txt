@@ -1,0 +1,18 @@
+# 전사 공통
+python-dotenv>=1.0.0
+openai>=1.0.0
+imageio-ffmpeg>=0.4.0
+
+# 회의자료 파싱
+pdfplumber>=0.10.0
+python-docx>=1.0.0
+python-pptx>=0.6.0
+
+# 폴더 감시 & 데스크톱 앱
+watchdog>=3.0.0
+pystray>=0.19.0
+Pillow>=10.0.0
+winotify>=1.1.0
+
+# Notion 업로드
+requests>=2.31.0

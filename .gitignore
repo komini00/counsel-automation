@@ -1,0 +1,48 @@
+# ===== 비밀 =====
+.env
+*.env
+!.env.example
+
+# ===== 녹음 / 전사 결과 =====
+input/
+output/
+_temp_audio/
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.mp4
+*.aac
+*.flac
+*.ogg
+
+# ===== 개인 설정 =====
+notion_folders.json
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Editor =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== 기타 =====
+*.log
+*.tmp
+*.bak
